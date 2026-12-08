@@ -3,7 +3,7 @@
 // Escribe código de país + número, sin +, espacios ni guiones.
 // Ejemplo: 529981234567
 
-const WHATSAPP_NUMBER = "52XXXXXXXXXX";
+const WHATSAPP_NUMBER = "529981576380";
 
 
 // ========================================
